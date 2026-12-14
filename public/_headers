@@ -1,0 +1,17 @@
+# Cloudflare Pages reads this file and adds these HTTP headers to responses.
+# Check them after going live at https://securityheaders.com/?q=mahbubur.net
+
+/*
+  # Only load scripts, styles and fonts from this site; the one outside call is the GitHub API.
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://api.github.com; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests
+  # Always use HTTPS for a year (Cloudflare serves HTTPS on this domain).
+  Strict-Transport-Security: max-age=31536000
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()
+  Cross-Origin-Opener-Policy: same-origin
+
+# The font never changes, so browsers can keep it for a year.
+/fonts/*
+  Cache-Control: public, max-age=31536000, immutable

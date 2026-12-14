@@ -1,0 +1,10 @@
+// Cloudflare Workers config. The website itself is everything in ./public.
+{
+  "name": "mahbubur-net",
+  "compatibility_date": "2026-12-14",
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "404-page",      // unknown addresses show public/404.html
+    "html_handling": "auto-trailing-slash"
+  }
+}
