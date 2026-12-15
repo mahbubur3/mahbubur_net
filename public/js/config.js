@@ -90,7 +90,7 @@ window.SITE = {
       title: "Bachelor of Science, Computer Science (Cyber Security)",
       org: "St Mary's University, Twickenham",
       start: "Jan 2026",
-      end: "Dec 2028",
+      end: "",
     },
     {
       title: "Diploma in Engineering, Computer Technology",
