@@ -24,7 +24,7 @@ window.SITE = {
 
   skills: [
     { group: "Languages",  items: ["Python", "C", "C++", "Java", "JavaScript", "Bash"] },
-    { group: "Web",        items: ["React", "Redux", "Bootstrap", "Pandas"] },
+    { group: "Web",        items: ["React", "Redux", "Django"] },
     { group: "Networking", items: ["Linux", "Subnetting (VLSM)", "VLANs", "ACLs", "DHCP", "Cisco Packet Tracer"] },
   ],
 
@@ -80,7 +80,7 @@ window.SITE = {
       kind: "Freelance, Remote",
       start: "Jun 2020",
       end: "Aug 2022",
-      note: "Designed user experiences for clients, turning their requirements into practical solutions.",
+      // note: "Designed user experiences for clients, turning their requirements into practical solutions.",
     },
   ],
 
@@ -94,7 +94,7 @@ window.SITE = {
     },
     {
       title: "Diploma in Engineering, Computer Technology",
-      org: "Moulvibazar Polytechnic Institute",
+      org: "Moulvibazar Polytechnic Institute, Moulvibazar",
       start: "Aug 2018",
       end: "May 2023",
     },
@@ -102,8 +102,9 @@ window.SITE = {
 
   /* ---------- Certifications (newest first) ---------- */
   certifications: [
+    { title: "Python & Django", org: "Udemy (Dennis Ivy)", date: "Nov 2022" },
     { title: "Full Stack Development", org: "Bohubrihi", date: "Jun 2022" },
-    { title: "Programming Contest",    org: "ICT Division, Bangladesh", date: "Jun 2021" },
+    { title: "Programming Contest (Senior Category)",    org: "ICT Division, Bangladesh", date: "Jun 2021" },
     // TODO: add your third certificate here
   ],
 };
