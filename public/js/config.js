@@ -87,18 +87,16 @@ window.SITE = {
   /* ---------- Education (newest first) ---------- */
   education: [
     {
-      title: "BSc Computer Science (Cyber Security)",
+      title: "Bachelor of Science, Computer Science (Cyber Security)",
       org: "St Mary's University, Twickenham",
       start: "Jan 2026",
       end: "Dec 2028",
-      note: "Societies: E-Sports, Creative Writing & Book Club, Badminton.",
     },
     {
       title: "Diploma in Engineering, Computer Technology",
       org: "Moulvibazar Polytechnic Institute",
       start: "Aug 2018",
       end: "May 2023",
-      note: "Four-year diploma under the Bangladesh Technical Education Board. Programming contests, science fair, IT olympiad volunteering.",
     },
   ],
 
