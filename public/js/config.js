@@ -70,6 +70,14 @@ window.SITE = {
   /* ---------- Experience (newest first) ---------- */
   experience: [
     {
+      title: "Industrial Attachment, Web Development",
+      org: "eSkill IT",
+      kind: "Diploma placement",
+      start: "Jan 2023",
+      end: "Apr 2023",
+      note: "Four-month placement as part of my engineering diploma, building and testing web applications alongside the development team.",
+    },
+    {
       title: "Campus Ambassador",
       org: "ICT Olympiad Bangladesh",
       // kind: "Volunteer",
@@ -85,6 +93,7 @@ window.SITE = {
       end: "Aug 2022",
       note: "Designed web and mobile interfaces for international clients in Figma. Learned to see a system through its users' eyes: where they hesitate, what they ignore, and what they'd work around."
     },
+    
   ],
 
   /* ---------- Education (newest first) ---------- */
