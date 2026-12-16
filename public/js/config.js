@@ -5,9 +5,8 @@
 window.SITE = {
   /* ---------- Intro ---------- */
   name: "Mahbubur Rahman",
-  role: "Cyber security student",
-  location: "London, UK",
-  intro: "I study Computer Science (Cyber Security) at St Mary's University, Twickenham, with a focus on cloud and application security.",
+  role: "Thinking in reverse · London",
+  intro: "Builders ask ‘how does this work?’ I’ve learned to ask ‘how could this fail?’",
 
   email: "contact@mahbubur.net",
 
@@ -18,14 +17,17 @@ window.SITE = {
 
   /* ---------- About ---------- */
   about: [
-    "Before university I completed a four-year Diploma in Engineering in Computer Technology in Bangladesh. I've built web and software projects in Python, Java, React and Redux.",
-    "For over two years I worked remotely as a freelance UX designer on Fiverr, which taught me to turn client requirements into practical solutions. Outside my degree, I'm building my security skills through labs and certifications.",
+    "For two years I designed for users: what they want, where they get stuck. Security asked me to flip that around and think about the person who wants the system to fail.",
+    "Holding both views at once is what I’m working on, especially in application and cloud security, where the choices designers and developers make become the attack surface. Before St Mary’s, I completed a four-year Diploma in Engineering in Computer Technology in Bangladesh and worked as a freelance UX designer on Fiverr.",
   ],
 
   skills: [
+    { group: "Security",   items: ["OWASP Top 10", "Password policy analysis", "Security headers", "Wireshark"] },
+    { group: "Cloud",      items: ["Cloudflare (Workers, DNS, DNSSEC)", "Email security (SPF, DKIM, DMARC)"] },
+    { group: "Networking", items: ["Subnetting (VLSM)", "VLANs", "ACLs", "DHCP", "Cisco Packet Tracer"] },
     { group: "Languages",  items: ["Python", "C", "C++", "Java", "JavaScript", "Bash"] },
     { group: "Web",        items: ["React", "Redux", "Django"] },
-    { group: "Networking", items: ["Linux", "Subnetting (VLSM)", "VLANs", "ACLs", "DHCP", "Cisco Packet Tracer"] },
+    { group: "Tools",      items: ["Linux", "Git", "GitHub"] },
   ],
 
   /* ---------- Projects (in the order you want them shown) ----------
@@ -73,6 +75,7 @@ window.SITE = {
       // kind: "Volunteer",
       start: "Jul 2022",
       end: "Mar 2023",
+      note: "Represented the national ICT Olympiad at Moulvibazar Polytechnic Institute, encouraging students to compete and guiding them through registration."
     },
     {
       title: "User Experience Designer",
@@ -80,7 +83,7 @@ window.SITE = {
       kind: "Freelance, Remote",
       start: "Jun 2020",
       end: "Aug 2022",
-      // note: "Designed user experiences for clients, turning their requirements into practical solutions.",
+      note: "Designed web and mobile interfaces for international clients in Figma. Learned to see a system through its users' eyes: where they hesitate, what they ignore, and what they'd work around."
     },
   ],
 

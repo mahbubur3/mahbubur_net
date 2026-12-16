@@ -292,7 +292,7 @@
     renderProjects(),
     renderTimeline("experience", "Experience", site.experience),
     renderTimeline("education", "Education", site.education),
-    renderTimeline("certifications", "Certifications", site.certifications),
+    renderTimeline("certifications", "Certifications & Awards", site.certifications),
   ].filter(Boolean);
 
   var navItems = sections.map(function (node) {
@@ -313,5 +313,4 @@
   document.body.appendChild(renderFooter());
   document.body.appendChild(renderDock(dockItems));
   initNav(navItems);
-  document.title = site.name + (site.role ? ", " + site.role : "");
 })();
