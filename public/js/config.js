@@ -6,7 +6,7 @@ window.SITE = {
   /* ---------- Intro ---------- */
   name: "Mahbubur Rahman",
   role: "Thinking in reverse · London",
-  intro: "Builders ask ‘how does this work?’ I’ve learned to ask ‘how could this fail?’",
+  intro: "Builders ask ‘how does this work?’ Security asks ‘how could this fail?’",
 
   email: "contact@mahbubur.net",
 
@@ -17,8 +17,8 @@ window.SITE = {
 
   /* ---------- About ---------- */
   about: [
-    "For two years I designed for users: what they want, where they get stuck. Security asked me to flip that around and think about the person who wants the system to fail.",
-    "Holding both views at once is what I’m working on, especially in application and cloud security, where the choices designers and developers make become the attack surface. Before St Mary’s, I completed a four-year Diploma in Engineering in Computer Technology in Bangladesh and worked as a freelance UX designer on Fiverr.",
+    "Two years of designing for users: what they want, where they get stuck. Then security flipped the question, towards the person who wants the system to fail.",
+    "Holding both views at once is the work now, especially in application and cloud security, where the choices designers and developers make become the attack surface. Before St Mary’s: a four-year Diploma in Engineering in Computer Technology in Bangladesh, with freelance UX design on Fiverr alongside it.",
   ],
 
   skills: [
@@ -40,7 +40,7 @@ window.SITE = {
       context: "University project",
       start: "Nov 2026",
       end: "",    // empty = "Present"
-      description: "I modelled how secure my university's password policy is: 8 characters with a lowercase letter, uppercase letter, digit and symbol. A combinatorial model built on inclusion\u2013exclusion counts about 310 trillion valid 8-character passwords, and shows the composition rules shrink the search space by about 57%, so length matters far more than complexity. I checked the results with a Python tool, 16 unit tests, brute-force enumeration and a Monte Carlo simulation.",
+      description: "How secure is a typical university password policy: 8 characters with a lowercase letter, uppercase letter, digit and symbol? A combinatorial model built on inclusion–exclusion counts about 310 trillion valid 8-character passwords, and shows the composition rules shrink the search space by about 57%, so length matters far more than complexity. Results verified with a Python tool, 16 unit tests, brute-force enumeration and a Monte Carlo simulation.",
       tech: ["Python", "Matplotlib", "Discrete mathematics", "NIST SP 800-63B"],
       repo: "https://github.com/mahbubur3/CPS4002-ASSES",
       demo: "",
@@ -75,7 +75,7 @@ window.SITE = {
       kind: "Diploma placement",
       start: "Jan 2023",
       end: "Apr 2023",
-      note: "Four-month placement as part of my engineering diploma, building and testing web applications alongside the development team.",
+      note: "Four-month placement as part of the engineering diploma, building and testing web applications alongside the development team.",
     },
     {
       title: "Campus Ambassador",
